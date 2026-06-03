@@ -1,0 +1,199 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0 0 15px 15px;
+    margin-bottom: 20px;
+}
+
+/* Logo */
+.navbar .logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+/* Menu */
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* Hover menu */
+.navbar ul li a:hover {
+    background: rgba(255,255,255,0.25);
+    transform: translateY(-2px);
+}
+
+/* Background */
+body {
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    min-height: 100vh;
+    padding: 20px;
+    text-align: center;
+}
+
+
+/* Judul */
+h1 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Tombol tambah */
+a {
+    text-decoration: none;
+    padding: 10px 15px;
+    background: #00b894;
+    color: white;
+    border-radius: 8px;
+    display: inline-block;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #019875;
+    transform: translateY(-2px);
+}
+
+/* TABEL */
+table {
+    width: 85%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+
+    /* BAYANGAN */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+
+    /* ANIMASI */
+    transition: 0.3s;
+}
+
+/* Efek "ngangkat" */
+table:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+}
+
+/* Header */
+th {
+    background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+    color: white;
+    padding: 14px;
+}
+
+/* Isi tabel */
+td {
+    padding: 12px;
+}
+
+/* Zebra */
+tr:nth-child(even) {
+    background: #f5f6fa;
+}
+
+/* Hover baris */
+tr:hover {
+    background: #dfe6e9;
+}
+
+/* Tombol aksi */
+td a {
+    background: #0984e3;
+    margin: 2px;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 14px;
+}
+
+td a:last-child {
+    background: #d63031;
+}
+
+td a:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+/* FORM CONTAINER */
+.container {
+    width: 400px;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+
+    /* bayangan */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+
+    transition: 0.3s;
+}
+
+/* efek ngangkat */
+.container:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.35);
+}
+
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* INPUT */
+input, select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* efek saat diklik */
+input:focus, select:focus {
+    border-color: #6c5ce7;
+    box-shadow: 0 0 5px rgba(108,92,231,0.5);
+}
+
+/* tombol simpan */
+button {
+    background: #00b894;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #019875;
+    transform: translateY(-2px);
+}

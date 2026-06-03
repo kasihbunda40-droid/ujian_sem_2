@@ -1,0 +1,109 @@
+/* Reset dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    min-height: 100vh;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Judul */
+h1 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Tombol umum */
+a, button {
+    text-decoration: none;
+    padding: 10px 15px;
+    background: #00b894;
+    color: white;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+a:hover, button:hover {
+    background: #019875;
+}
+
+/* Container (untuk form) */
+.container {
+    width: 400px;
+    margin: 20px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+input:focus {
+    border-color: #6c5ce7;
+}
+
+/* Tabel */
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 85%;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+th {
+    background: #6c5ce7;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+}
+
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+tr:hover {
+    background: #dfe6e9;
+}
+
+/* Tombol aksi di tabel */
+td a {
+    background: #0984e3;
+    margin: 2px;
+}
+
+td a:last-child {
+    background: #d63031;
+}
+
+td a:hover {
+    opacity: 0.8;
+}
